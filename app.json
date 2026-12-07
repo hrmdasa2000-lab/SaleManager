@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "SaleManager",
+    "slug": "salemanager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#F0F9FF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hamidrezaasfa.salemanager"
+    },
+    "android": {
+      "package": "com.hamidrezaasfa.salemanager"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "experiments": {
+      "baseUrl": "/SaleManager"
+    }
+  }
+}
